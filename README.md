@@ -20,7 +20,7 @@
 <h1> </h1>
 <br>
 
-<img align="left" width="40%" src="images/homelab.jpg"/>
+<img align="left" width="40%" src="images/new.jpg"/>
 
 <b>
  <img src="https://media2.giphy.com/media/lnD5xdflbm41U8Izqe/giphy.gif" width="8%">
